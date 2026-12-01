@@ -28,5 +28,6 @@ Os comandos disponíveis são `pnpm dev`, `pnpm build`, `pnpm preview`, `pnpm li
 
 - [Visão técnica do projeto](docs/PROJETO.md): arquitetura, rotas, fluxos, contrato de API e limitações conhecidas.
 - [Execução local](docs/EXECUCAO-LOCAL.md): como avaliar o sistema com a API e o MySQL em Docker na própria máquina.
+- [Backend (API Laravel)](https://github.com/kauehenrick/fuxi-backend): autenticação e gerenciamento dos dados do acervo.
 
 `VITE_*` é exposto no navegador durante o build. Não coloque tokens, senhas ou chaves nessas variáveis.
